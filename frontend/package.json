@@ -1,0 +1,37 @@
+{
+  "name": "app-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "vue-tsc --noEmit",
+    "verify": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@arco-design/web-vue": "2.58.0",
+    "@vue-office/docx": "^1.6.3",
+    "@vue-office/excel": "^1.7.14",
+    "@wangeditor/editor": "^5.1.23",
+    "@wangeditor/editor-for-vue": "^5.1.12",
+    "dayjs": "1.11.23",
+    "exceljs": "4.4.0",
+    "flag-icons": "^7.7.0",
+    "jspdf": "^4.2.1",
+    "jszip": "^3.10.2",
+    "pdfjs-dist": "5.7.284",
+    "pinia": "^2.3.1",
+    "vue": "3.5.44",
+    "vue-demi": "^0.14.10",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@arco-plugins/vite-vue": "1.4.6",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.4.4",
+    "vue-tsc": "^2.2.0"
+  }
+}

@@ -1,0 +1,58 @@
+body {
+  --app-fill-1: #F7F8FA;
+  --app-primary-light-bg: #E8F2FF;
+  --app-primary-strong: #005BF5;
+  --app-warning-bg: #FFF4E6;
+  --app-error-bg: #FFECE8;
+  --app-chart-accent: #0EB9CC;
+  /* 图表类别色（浅色）：按序取用，不表达成败 */
+  --chart-series-1: #005BF5;
+  --chart-series-2: #0E7C8A;
+  --chart-series-3: #C25400;
+  --chart-series-4: #8B5CF6;
+  --app-fill-2: #F2F3F5;
+  --app-control-border: #DDDDDD;
+  --app-color-primary: rgb(var(--primary-6));
+  /* 品牌色实心底上的文字色（选中 tab、主按钮一类） */
+  --app-on-accent: #FFFFFF;
+  --app-color-success: rgb(var(--success-6));
+  --app-color-warning: rgb(var(--warning-6));
+  --app-color-danger: rgb(var(--danger-6));
+  --app-confirm-icon: #FF6B00;
+  --app-confirm-desc: #999999;
+  --app-surface-page: var(--color-bg-1);
+  --app-surface-container: var(--color-bg-2);
+  --app-surface-popup: var(--color-bg-popup);
+  --app-text-primary: var(--color-text-1);
+  --app-text-secondary: var(--color-text-2);
+  --app-text-muted: var(--color-text-3);
+  --app-divider: var(--color-border-2);
+  --app-table-header: #F6F7F9;
+  --app-spacing-page: 32px;
+  --app-radius-control: var(--border-radius-medium, 4px);
+  --app-notice-surface: #FFFFFF;
+  --app-notice-title: #333333;
+  --app-notice-copy: #666666;
+  --app-notice-muted: #999999;
+  --app-notice-indicator: #D40000;
+  --app-notice-radius: 4px;
+  --app-notice-shadow: 0 1px 2px -2px rgba(0,0,0,.16), 0 3px 6px 0 rgba(0,0,0,.12), 0 5px 12px 4px rgba(0,0,0,.08);
+  --app-shadow-4: 0 2px 6px rgba(0,0,0,.06);
+}
+body[arco-theme='dark'] {
+  --app-confirm-icon: var(--app-color-warning);
+  --app-confirm-desc: var(--color-text-3);
+  --app-fill-1: var(--color-bg-1);
+  --app-primary-light-bg: var(--color-primary-light-1);
+  --app-primary-strong: #4D8DF8;
+  --app-warning-bg: var(--color-warning-light-1);
+  --app-error-bg: var(--color-danger-light-1);
+  --app-chart-accent: #1DE4F3;
+  --chart-series-1: #6FA5FF;
+  --chart-series-2: #1DE4F3;
+  --chart-series-3: #FF9A4D;
+  --chart-series-4: #B18AFF;
+  --app-fill-2: #2E3138;
+  --app-control-border: #6E7684;
+  --app-table-header: var(--color-fill-2);
+}

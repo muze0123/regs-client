@@ -1,0 +1,46 @@
+.filter-panel { min-width: 0; background: var(--app-surface); border-radius: 16px; box-shadow: var(--app-shadow-4); }
+.filter-panel { --filter-chip: #f9fafb; --filter-chip-height: 24px; }
+:global(body[arco-theme='dark'] .filter-panel) { --filter-chip: var(--app-surface-soft); }
+.filters { display: grid; gap: 15px; padding: 18px 20px; }
+.filter-row { display: grid; grid-template-columns: 78px minmax(0, 1fr); align-items: start; gap: 15px; }
+.filter-label { line-height: var(--filter-chip-height); color: var(--color-text-1); }
+.choices { display: flex; flex-wrap: wrap; align-items: center; gap: 15px; min-width: 0; }
+.choice { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 46px; height: var(--filter-chip-height); padding-inline: 14px; border: 0; border-radius: 999px; background: var(--filter-chip); color: var(--color-text-2); font: inherit; cursor: pointer; }
+.choice:hover, .choice[aria-pressed="true"], .choice-selected, .choice[aria-expanded="true"] { color: var(--app-accent); background: var(--app-primary-light-bg); }
+.choice-arrow { flex: none; }
+.choice-arrow.expanded { transform: rotate(180deg); }
+.filter-note { color: var(--color-text-2); font-size: 12px; }
+:global(.arco-popover-popup-content.regulation-filter-popup) { padding: 0; border: 0; border-radius: 12px; background: var(--app-surface-popup); box-shadow: 0 6px 24px rgb(15 23 42 / 18%); }
+.checklist { width: min(260px, 80vw); max-height: 270px; overflow-y: auto; overscroll-behavior: contain; padding: 8px; }
+.checklist :deep(.arco-checkbox-group) { display: grid; gap: 0; }
+.checklist :deep(.arco-checkbox) { width: 100%; min-height: 36px; margin: 0; padding: 6px 10px; border-radius: 6px; align-items: center; }
+.checklist :deep(.arco-checkbox:hover) { background: var(--app-surface-soft); }
+.checklist :deep(.arco-checkbox.arco-checkbox-checked) { background: rgb(var(--primary-1)); }
+.checklist :deep(.arco-checkbox-label) { overflow-wrap: anywhere; }
+.date-popup { width: min(632px, calc(100vw - 32px)); }
+.calendar-toolbar, .date-actions { display: flex; gap: 8px; padding: 10px 14px; }
+.calendar-toolbar { justify-content: space-between; align-items: center; flex-wrap: wrap; border-bottom: 1px solid var(--app-divider); }
+.calendar-options { display: flex; flex-wrap: wrap; gap: 4px; }
+.calendar-body { max-height: 58dvh; overflow: auto; }
+.calendar-body :deep(.arco-picker-range-container) { border: 0; background: transparent; box-shadow: none; }
+.calendar-body :deep(.arco-picker-range-wrapper) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.calendar-body :deep(.arco-picker-range-wrapper > div), .calendar-body :deep(.arco-panel-date-inner) { width: 100%; min-width: 0; }
+.calendar-body :deep(.arco-picker-range-wrapper > div + div) { border-inline-start: 1px solid var(--app-divider); }
+.date-actions { justify-content: flex-end; border-top: 1px solid var(--app-divider); }
+.applied-filters { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid var(--app-divider); padding: 12px 20px 14px; }
+.applied-content { min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+.applied-chip { position: relative; display: inline-flex; min-width: 0; max-width: 100%; height: var(--filter-chip-height); padding-inline: 10px; border-radius: 999px; background: var(--filter-chip); color: var(--color-text-2); font-size: 12px; line-height: var(--filter-chip-height); }
+.applied-chip > span { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.remove-filter { position: absolute; inset-block-start: -5px; inset-inline-end: -4px; display: grid; width: 16px; height: 16px; place-items: center; border: 0; border-radius: 50%; padding: 0; background: var(--app-surface); color: var(--color-text-2); font-size: 14px; cursor: pointer; opacity: 0; }
+.applied-chip:hover .remove-filter, .remove-filter:focus-visible { opacity: 1; }
+@media (hover: none) { .remove-filter { opacity: 1; } }
+.clear-filters { flex: none; }
+@media (max-width: 620px) {
+  .calendar-body :deep(.arco-picker-range-wrapper) { grid-template-columns: minmax(0, 1fr); }
+  .calendar-body :deep(.arco-picker-range-wrapper > div + div) { border-inline-start: 0; border-top: 1px solid var(--app-divider); }
+}
+@media (max-width: 767px) {
+  .filters, .applied-filters { padding-inline: 12px; }
+  .filter-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .checklist :deep(.arco-checkbox) { min-height: 44px; }
+}

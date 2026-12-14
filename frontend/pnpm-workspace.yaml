@@ -1,0 +1,8 @@
+allowBuilds:
+  '@vue-office/docx': false
+  '@vue-office/excel': false
+  core-js: set this to true or false
+  es5-ext: true
+  esbuild: true
+  fsevents: true
+  vue-demi: true

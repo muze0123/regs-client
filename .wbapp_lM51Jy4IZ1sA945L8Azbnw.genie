@@ -1,0 +1,5 @@
+appId: wbapp_lM51Jy4IZ1sA945L8Azbnw
+name: 车合规标准法规库
+localDir: /Users/zhangbin/Desktop/麦唐/法规库/法规库-客户端/frontend
+appType: web
+entryHtml: index.html
